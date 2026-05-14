@@ -1,0 +1,15 @@
+arch: UNet
+deep_supervision: false
+img_ext: .jpg
+input_channels: 3
+input_h: 512
+input_w: 512
+loss: BCEDiceLoss
+lr: 7.0e-05
+mask_ext: .png
+name: leafandmask_full_unet
+num_classes: 1
+num_workers: 0
+stage1: 5
+stage2: 15
+weight_decay: 0.0001
