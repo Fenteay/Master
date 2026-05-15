@@ -1,0 +1,10 @@
+dataset: leafandmask_full
+test_samples: 118
+loss: 0.995973
+iou: 0.353348
+dice: 0.484718
+pred_fg_ratio_avg: 0.349571
+pred_prob_mean_avg: 0.372096
+train_fg_ratio: 0.149937
+pred_threshold: 0.5000
+pos_weight: 5.669462

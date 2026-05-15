@@ -1,0 +1,15 @@
+dataset: leafandmask_trial
+arch: UNet
+test_samples: 20
+loss: 1.099810
+iou: 0.000000
+dice: 0.000000
+pred_fg_ratio_avg: 0.185521
+pred_prob_mean_avg: 0.401999
+train_fg_ratio: 0.185514
+pred_threshold: 0.5000
+pos_weight: 1.000000
+use_amp: False
+pin_memory: False
+persistent_workers: False
+num_workers: 0
