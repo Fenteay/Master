@@ -2,6 +2,8 @@
 
 Target and Task-specific Source-Free Domain Adaptation (SFUDA) for leaf segmentation.
 
+Link Dataset : https://drive.google.com/drive/folders/1BXbctBk2bHzed_l2q7sYuadTn5cqC2Iy?usp=drive_link
+
 ## 1. Muc tieu du an
 
 Du an nay dung mo hinh segmentation (UNet family) de:
