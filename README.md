@@ -4,10 +4,12 @@ Target and Task-specific Source-Free Domain Adaptation (SFUDA) for leaf segmenta
 
 Link Dataset: https://drive.google.com/drive/folders/1BXbctBk2bHzed_l2q7sYuadTn5cqC2Iy?usp=drive_link
 
+Link Dataset gốc: https://github.com/tqwei05/PlantSeg
+
 ## Quick Start (3 lenh)
 
 ```powershell
-cd E:\Python\Master
+cd Master
 python train_source.py --dataset leaf_hrf_style --arch UNet --epochs 50 --batch_size 4 --lr 1e-4 --img-ext .jpg --missing-mask-strategy error --auto-pos-weight --num-workers 0
 python tt_sfuda_2d.py --source leaf_hrf_style_unet --target leaf_rite_style --max-train-steps 0
 ```
@@ -24,7 +26,7 @@ Pipeline chinh nam o `tt_sfuda_2d.py` va `train_source.py`.
 ## 2. Cau truc thu muc
 
 ```
-tt_sfuda_leaf/
+Master/
 |- tt_sfuda_2d.py
 |- train_source.py
 |- dataset.py
@@ -53,7 +55,7 @@ tt_sfuda_leaf/
 ### 4.1 Tao virtual environment (Windows PowerShell)
 
 ```powershell
-cd E:\Python\Master
+cd Master
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
@@ -88,7 +90,7 @@ Root du lieu dung cho repo nay la:
 Hai script (`train_source.py`, `tt_sfuda_2d.py`) se doc theo cau truc sau:
 
 ```text
-E:\Python\Master\inputs\inputs\
+Master\inputs\inputs\
   <dataset_name>\
     train\
       images\
@@ -223,7 +225,7 @@ Sau do sua noi dung ben trong file config moi neu can.
 ### 7.4 Lenh chay co ban
 
 ```powershell
-cd E:\Python\Master
+cd Master
 python tt_sfuda_2d.py --source leaf_hrf_style_unet --target leaf_rite_style
 ```
 
@@ -285,15 +287,8 @@ Cap nhat theo artifact dang co trong repo (May 15, 2026):
 	- pred_threshold: 0.5000
 	- pos_weight: 5.669462
 
-- Adaptation outputs hien co:
-	- `results_leaf_hrf_style_masks`: 118 mask PNG
-	- `results_leaf_rite_style_masks`: 118 mask PNG
-	- `adapted_target_model_leaf_hrf_style.pth` (LastWriteTime: 2026-05-13 21:41:12)
-	- `adapted_target_model_leaf_rite_style.pth` (LastWriteTime: 2026-05-15 19:10:07)
 
-Luu y:
-- Hien chua co file metrics rieng theo ten `leaf_hrf_style_unet_source_eval/metrics.txt`.
-- Neu ban muon dong bo so lieu chinh xac cho cap `leaf_hrf_style -> leaf_rite_style`, hay chay lai train/eval va luu metrics theo 1 duong dan co dinh (vi du `results/leaf_hrf_style_unet_source_eval/metrics.txt`).
+
 
 
 
